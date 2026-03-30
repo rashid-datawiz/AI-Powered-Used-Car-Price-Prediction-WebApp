@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Price Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Car Price Prediction</h1>
+        <form id="prediction-form">
+            <label for="Brand">Brand:</label>
+            <input type="text" id="Brand" name="Brand"><br><br>
+
+            <label for="Year">Year:</label>
+            <input type="number" id="Year" name="Year"><br><br>
+
+            <label for="Model">Model:</label>
+            <input type="text" id="Model" name="Model"><br><br>
+
+            <label for="Car/Suv">Car/Suv:</label>
+            <input type="text" id="Car/Suv" name="Car/Suv"><br><br>
+
+            <label for="UsedOrNew">UsedOrNew:</label>
+            <select id="UsedOrNew" name="UsedOrNew">
+                <option value="USED">USED</option>
+                <option value="NEW">NEW</option>
+                <option value="DEMO">DEMO</option>
+            </select><br><br>
+
+            <label for="Transmission">Transmission:</label>
+            <select id="Transmission" name="Transmission">
+                <option value="Automatic">Automatic</option>
+                <option value="Manual">Manual</option>
+                <option value="-">-</option>
+            </select><br><br>
+
+            <label for="Engine">Engine (L):</label>
+            <input type="number" step="0.1" id="Engine" name="Engine"><br><br>
+
+            <label for="DriveType">DriveType:</label>
+            <select id="DriveType" name="DriveType">
+                <option value="AWD">AWD</option>
+                <option value="Front">Front</option>
+                <option value="Rear">Rear</option>
+                <option value="4WD">4WD</option>
+                <option value="Other">Other</option>
+            </select><br><br>
+
+            <label for="FuelType">FuelType:</label>
+            <select id="FuelType" name="FuelType">
+                <option value="Diesel">Diesel</option>
+                <option value="Premium">Premium</option>
+                <option value="Unleaded">Unleaded</option>
+                <option value="Electric">Electric</option>
+                <option value="Hybrid">Hybrid</option>
+                <option value="LPG">LPG</option>
+                <option value="Leaded">Leaded</option>
+                <option value="Other">Other</option>
+                 <option value="-">-</option>
+            </select><br><br>
+
+            <label for="FuelConsumption">FuelConsumption (L/100km):</label>
+            <input type="number" step="0.1" id="FuelConsumption" name="FuelConsumption"><br><br>
+
+            <label for="Kilometres">Kilometres:</label>
+            <input type="number" id="Kilometres" name="Kilometres"><br><br>
+
+            <label for="Location">Location:</label>
+            <input type="text" id="Location" name="Location"><br><br>
+
+            <label for="CylindersinEngine">Cylinders in Engine:</label>
+            <input type="number" id="CylindersinEngine" name="CylindersinEngine"><br><br>
+
+            <label for="BodyType">BodyType:</label>
+            <input type="text" id="BodyType" name="BodyType"><br><br>
+
+            <label for="Doors">Doors:</label>
+            <input type="number" id="Doors" name="Doors"><br><br>
+
+            <label for="Seats">Seats:</label>
+            <input type="number" id="Seats" name="Seats"><br><br>
+
+            <label for="ColourExt">Exterior Colour:</label>
+            <input type="text" id="ColourExt" name="ColourExt"><br><br>
+
+             <label for="ColourInt">Interior Colour:</label>
+            <input type="text" id="ColourInt" name="ColourInt"><br><br>
+
+
+            <button type="submit">Predict Price</button>
+        </form>
+
+        <div id="prediction-result">
+            <!-- Prediction result will be displayed here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
